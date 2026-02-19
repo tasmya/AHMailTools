@@ -1,0 +1,5 @@
+## Interface: 11200
+## Title: AHMailTools
+## Notes: Quick buttons for AH Mail (Money, Won, Cancelled, Expired)
+## Dependencies: pfUI
+AHMailTools.lua
